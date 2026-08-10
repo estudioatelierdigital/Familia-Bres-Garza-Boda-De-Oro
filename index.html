@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5efe4" />
+  <title>Familia Bres Garza | Bodas de Oro</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="intro" id="intro">
+    <div class="intro-bg"></div>
+    <div class="intro-card glass reveal-intro">
+      <p class="eyebrow">BODAS DE ORO</p>
+      <h1 id="introFamilyName" class="cursive-title">Familia Bres Garza</h1>
+      <div class="gold-line"></div>
+      <p id="introDate">19 de Septiembre de 2026</p>
+      <button class="btn btn-primary" type="button" id="openInvitation">
+        Abrir invitación
+      </button>
+    </div>
+  </div>
+
+  <button class="music-button glass" type="button" id="musicButton" aria-label="Activar o pausar música">
+    <i class="fa-solid fa-volume-high"></i>
+  </button>
+
+  <audio id="backgroundMusic" loop preload="auto">
+    <!-- Reemplaza este archivo por la canción final en MP3 -->
+    <source src="assets/audio/musica.mp3" type="audio/mp3" />
+  </audio>
+
+  <header class="hero">
+    
+    <img class="hero-image" id="heroImage" src="assets/img/image_73c500.jpg" alt="Foto principal de la Familia Bres Garza" />
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow">CELEBREMOS JUNTOS</p>
+      <h1 id="familyName" class="cursive-title">Familia Bres Garza</h1>
+      <p class="couple-full-name" id="coupleFullName">
+        María del Carmen Garza García & Augusto Francisco Bres Pintos
+      </p>
+      <div class="gold-line"></div>
+      <p class="hero-text" id="heroText">
+        50 años de amor, fe y bendiciones compartidas.
+      </p>
+
+      <div class="countdown glass" aria-label="Cuenta regresiva para el evento">
+        <div class="count-item">
+          <span id="days">00</span>
+          <small>Días</small>
+        </div>
+        <div class="count-item">
+          <span id="hours">00</span>
+          <small>Horas</small>
+        </div>
+        <div class="count-item">
+          <span id="minutes">00</span>
+          <small>Min</small>
+        </div>
+        <div class="count-item">
+          <span id="seconds">00</span>
+          <small>Seg</small>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section intro-message reveal">
+      <div class="container narrow">
+        <p class="section-kicker">CON ALEGRÍA</p>
+        <h2 class="cursive-title">Una historia que merece celebrarse</h2>
+        <div class="glass card text-card">
+          <p id="mainInvitationText">
+            Con inmensa gratitud a Dios por el camino recorrido, queremos invitarte a celebrar las bodas de oro de María del Carmen y Augusto Francisco. Será un honor contar con tu presencia en este día tan especial para nuestra familia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-title">
+          <p>FECHA ESPECIAL</p>
+          <h2 class="cursive-title">19 de Septiembre de 2026</h2>
+        </div>
+
+        <div class="event-layout">
+          <article class="glass event-card">
+            <div class="event-icon">
+              <i class="fa-solid fa-church"></i>
+            </div>
+            <p class="event-label">Ceremonia religiosa</p>
+            <h3>Parroquia de Santa Rita de Casia</h3>
+            <p class="event-hour">7:00 PM</p>
+            <p class="event-address">
+              César López de Lara 17, Fovissste, 87020 Ciudad Victoria, Tamaulipas.
+            </p>
+            <a class="btn btn-secondary" href="https://maps.app.goo.gl/BinZ21bz2KRJH1cu6" target="_blank" rel="noopener noreferrer">
+              Ver ubicación
+            </a>
+          </article>
+
+          <article class="glass event-card featured">
+            <div class="event-icon">
+              <i class="fa-solid fa-champagne-glasses"></i>
+            </div>
+            <p class="event-label">Recepción</p>
+            <h3>Salón Andare</h3>
+            <p class="event-hour">8:00 PM</p>
+            <p class="event-address">
+              C. Avenida del Valle 1110, C.P. 87025, Ciudad Victoria, Tamaulipas.
+            </p>
+            <a class="btn btn-secondary" href="https://maps.app.goo.gl/mYFZ4uriWwc8e4D98?g_st=ic" target="_blank" rel="noopener noreferrer">
+              Ver ubicación
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split-section reveal">
+      <div class="container split-grid">
+        <div class="photo-frame">
+          <!-- Reemplaza esta imagen por una foto secundaria -->
+          <img src="assets/img/foto1.jpg" alt="Recuerdo familiar" />
+        </div>
+
+        <div class="split-content">
+          <p class="section-kicker">DRESS CODE</p>
+          <h2 class="cursive-title">Formal</h2>
+          <p>
+            Agradecemos acompañarnos con vestimenta formal.
+          </p>
+          <div class="palette" aria-label="Paleta sugerida de colores">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="guestNotesSection">
+      <div class="container cards-grid">
+        <article class="glass card info-card">
+          <i class="fa-solid fa-envelope-open-text"></i>
+          <h3>Lluvia de sobres</h3>
+          <p>
+            Su presencia es nuestro mayor regalo. Si desean tener un detalle con nosotros, agradeceremos una lluvia de sobres.
+          </p>
+        </article>
+
+        <article class="glass card info-card" id="adultOnlyCard">
+          <i class="fa-solid fa-user-group"></i>
+          <h3>No niños</h3>
+          <p>
+            Con mucho cariño, les pedimos considerar que esta celebración será exclusiva para adultos. Agradecemos su comprensión.
+          </p>
+        </article>
+
+        <article class="glass card info-card">
+          <i class="fa-solid fa-heart"></i>
+          <h3>Mensaje familiar</h3>
+          <p>
+            Gracias por formar parte de esta historia de amor, unión y bendiciones. Su compañía hará que este día sea aún más especial.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container narrow">
+        <div class="section-title">
+          <p>CONFIRMACIÓN</p>
+          <h2 class="cursive-title">Confirma tu asistencia</h2>
+        </div>
+        <div class="glass card rsvp-card">
+          <p>
+            Para ayudarnos con la organización, agradecemos confirmar tu asistencia por WhatsApp.
+          </p>
+          <a class="btn btn-primary" id="whatsappButton" href="#" target="_blank" rel="noopener noreferrer">
+            Confirmar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-title">
+          <p>GALERÍA</p>
+          <h2 class="cursive-title">Recuerdos de una vida juntos</h2>
+        </div>
+        <div class="gallery" id="galleryContainer"></div>
+      </div>
+    </section>
+
+    <section class="section final-section reveal">
+      <div class="container narrow">
+        <div class="glass card final-card">
+          <p class="section-kicker">CON CARIÑO</p>
+          <h2 class="cursive-title">Familia Bres Garza</h2>
+          <p>
+            Nos encantará compartir contigo esta celebración tan significativa.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <!-- ===================== -->
+<!-- MARCA -->
+<!-- ===================== -->
+
+<footer class="brand-section">
+
+  <div class="brand-divider"></div>
+
+  <img
+    src="assets/img/logo.png"
+    alt="Logo Atelier Digital"
+    class="brand-logo"
+  >
+
+  <p class="brand-created">
+    Creado por
+  </p>
+
+  <h3 class="brand-name">
+    ATELIER DIGITAL
+  </h3>
+
+  <p class="brand-text">
+    Invitaciones digitales personalizadas para bodas, XV años y eventos especiales.
+  </p>
+
+  <div class="brand-social">
+
+    <a
+      href="https://www.instagram.com/atelier.digitalmx?igsh=M2k4cjhkeDNyZDQ3"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Instagram de Atelier Digital"
+    >
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a
+      href="https://www.facebook.com/share/1HRgm8RcM1/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Facebook de Atelier Digital"
+    >
+      <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+  </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close-lightbox" id="closeLightbox" type="button" aria-label="Cerrar imagen">
+      &times;
+    </button>
+    <img src="" id="lightboxImage" alt="Imagen de galería ampliada" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
